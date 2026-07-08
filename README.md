@@ -16,13 +16,13 @@ It is **not** for:
 Clone into your Claude Code skills directory:
 
 ```bash
-git clone https://github.com/Emily27-alt/html-to-pptx.git ~/.claude/skills/html-to-pptx
+git clone https://github.com/PAISHU_AGI/Claude-design-html-to-pptx.git ~/.claude/skills/Claude-design-html-to-pptx
 ```
 
 Or, if you keep skills in a project:
 
 ```bash
-git clone https://github.com/Emily27-alt/html-to-pptx.git .claude/skills/html-to-pptx
+git clone https://github.com/PAISHU_AGI/Claude-design-html-to-pptx.git .claude/skills/Claude-design-html-to-pptx
 ```
 
 Runtime dependencies (installed once, system-wide):
